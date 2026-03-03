@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "relatori_dados_IMDb"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9930d6fc-4557-42f4-ae86-ed270071534c"
+  }
+}
