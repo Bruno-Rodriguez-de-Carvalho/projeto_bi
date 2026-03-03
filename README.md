@@ -1,0 +1,1 @@
+#trabalhos da parte basica de terminal, git, gitHub para versionamento de projeos de dados
